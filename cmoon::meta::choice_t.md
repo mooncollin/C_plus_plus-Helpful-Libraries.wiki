@@ -1,4 +1,4 @@
-<sub>Defined in module [<cmoon\:\:meta\:\:choice_t>](https://github.com/mooncollin/C_plus_plus-Helpful-Libraries/blob/master/src/cmoon/meta/choice_t.ixx)</sub>
+<sub>Defined in module [<cmoon.meta.choice_t>](https://github.com/mooncollin/C_plus_plus-Helpful-Libraries/blob/master/src/cmoon/meta/choice_t.ixx)</sub>
 
 ***
 
