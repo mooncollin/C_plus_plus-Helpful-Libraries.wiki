@@ -1,7 +1,7 @@
 The Meta library is a collection of classes and functions that assist in meta programming. This often involves dealing with types and compile-time values.
 
 ## Type Utilities
-choice_t
+[`choice_t`](https://github.com/mooncollin/C_plus_plus-Helpful-Libraries/wiki/cmoon::meta::choice_t): Utility for choosing different strategies
 
 type_list
 
