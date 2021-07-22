@@ -1,4 +1,4 @@
-<sub>Defined in module [<cmoon\:\:meta\:\:choice_t>](https://github.com/mooncollin/C_plus_plus-Helpful-Libraries/blob/master/src/cmoon/meta/meta.ixx)</sub>
+<sub>Defined in module [<cmoon\:\:meta\:\:meta>](https://github.com/mooncollin/C_plus_plus-Helpful-Libraries/blob/master/src/cmoon/meta/meta.ixx)</sub>
 
 The Meta library is a collection of classes and functions that assist in meta programming. This often involves dealing with types and compile-time values.
 
