@@ -1,7 +1,5 @@
 # Welcome to the Collin Moon's C++ libraries wiki!
 
-***
-
 This wiki will contain documentation about each library and its following public API. Because these libraries can change often, this wiki may be behind the current implementation. Over time, everything will get updated.
 
 Currently, lots of libraries are not compiling because of use bleeding-edge features, such as [modules](https://en.cppreference.com/w/cpp/language/modules). Each library home page will denote their development and test status.
