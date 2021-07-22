@@ -20,3 +20,6 @@ All tests is under the [tests](https://github.com/mooncollin/C_plus_plus-Helpful
 Each library within this project will be its own module. Every module is prefixed with `cmoon`, as to distinguish it from other projects. The naming convention is similar to Java's packages/imports. For example, to import the [json](https://github.com/mooncollin/C_plus_plus-Helpful-Libraries/tree/master/src/cmoon/json) library, you would type: `import cmoon.json`.
 
 Other libraries may have sub-modules within, which may tack on more names to the importing module. Each library's home page will show how to import its public API.
+
+## Libraries
+* [Meta](https://github.com/mooncollin/C_plus_plus-Helpful-Libraries/wiki/Meta-Library)
