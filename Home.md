@@ -22,4 +22,4 @@ Each library within this project will be its own module. Every module is prefixe
 Other libraries may have sub-modules within, which may tack on more names to the importing module. Each library's home page will show how to import its public API.
 
 ## Libraries
-* [Meta](https://github.com/mooncollin/C_plus_plus-Helpful-Libraries/wiki/Meta-Library)
+* [Meta](https://github.com/mooncollin/C_plus_plus-Helpful-Libraries/wiki/Meta-Library): Meta programming utilities
