@@ -1,5 +1,5 @@
 [Home](https://github.com/mooncollin/C_plus_plus-Helpful-Libraries/wiki) / [Meta](https://github.com/mooncollin/C_plus_plus-Helpful-Libraries/wiki/Meta-Library) / type_list
-***
+
 <sub>Defined in module [<cmoon.meta.type_list>](https://github.com/mooncollin/C_plus_plus-Helpful-Libraries/blob/master/src/cmoon/meta/type_list.ixx)</sub>
 
 ***
