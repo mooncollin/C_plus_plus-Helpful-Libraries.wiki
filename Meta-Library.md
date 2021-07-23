@@ -5,7 +5,7 @@ The Meta library is a collection of classes and functions that assist in meta pr
 ## Type Utilities
 [`choice_t`](https://github.com/mooncollin/C_plus_plus-Helpful-Libraries/wiki/cmoon::meta::choice_t): Utility for choosing different strategies
 
-[`type_list`](https://github.com/mooncollin/C_plus_plus-Helpful-Libraries/wiki/cmoon::meta::type_list)
+[`type_list`](https://github.com/mooncollin/C_plus_plus-Helpful-Libraries/wiki/cmoon::meta::type_list): Class for storing a list of types, similar to `std::tuple`, but with more functionality 
 
 ## Value Utilities
 value_list
