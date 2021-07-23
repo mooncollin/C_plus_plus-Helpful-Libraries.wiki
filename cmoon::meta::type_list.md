@@ -25,6 +25,7 @@ struct type_list;
 | complete_type | Templated typedef of a templated type that is completed by passing `Types...` and optional extra types |
 
 ### Member type definitions
+**type**
 ```c++
 template<typename... Types>
 template<index_type N>
@@ -33,12 +34,14 @@ using type_list<Types...>::type<N> = /* see below */;
 
 The alias denotes a type that is the Nth type from the `type_list`'s `Types...` parameter pack, starting at 0.
 
+**append**
 ```c++
 template<typename... Types>
 template<typename... Types2>
 using type_list<Types...>::append<Types2...> = type_list<Types..., Types2...>;
 ```
 
+**concatenate**
 ```c++
 template<typename... Types>
 template<typename... TypeLists>
@@ -49,6 +52,7 @@ The concatenate alias denotes a `type_list` that contains all the types of this 
 
 Calling concatenate with types that are not specializations of `type_list` are ill-formed.
 
+**filter**
 ```c++
 template<typename... Types>
 template<template<typename> class Predicate>
@@ -57,12 +61,14 @@ using type_list<Types...>::filter<Predicate> = /* see below */;
 
 The filter alias denotes a `type_list` containing types from `Types...` in which `Predicate<Types>::value` is true.
 
+**transform**
 ```c++
 template<typename... Types>
 template<template<typename> class Function>
 using type_list<Types...>::transform<Function> = type_list<typename Function<Types>::type...>;
 ```
 
+**sub_list**
 ```c++
 template<typename... Types>
 template<index_type Offset, index_type Count = -1>
@@ -73,6 +79,7 @@ The sub_list alias denotes a `type_list` containing `Count` types from `Types...
 
 Calling sub_list with an `Offset` that is larger than or equal to `sizeof...(Types)` is ill-formed.
 
+**complete_type**
 ```c++
 template<typename... Types>
 template<template<typename...> typename T, typename... ExtraArgs>
