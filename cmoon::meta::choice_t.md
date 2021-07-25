@@ -13,7 +13,7 @@ struct choice_t
 };
 ```
 
-Used in meta programming to instantiate different `choice_t` based on compile-time choices about a given path. The `no_throw` member is can be queried to check if the choice is not throwing (such as a choice for a given function call).
+Used in meta programming to instantiate different `choice_t` based on compile-time choices about a given path. The `no_throw` member can be queried to check if the choice is not throwing (such as a choice for a given function call).
 
 ## Template Parameters
 **T** - The chosen type, or strategy
