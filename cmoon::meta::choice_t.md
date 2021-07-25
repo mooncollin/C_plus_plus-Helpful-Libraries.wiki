@@ -66,7 +66,7 @@ void func2(const T& value) noexcept(choose<T>().no_throw)
 {
     // Find out what kind of call we can make, and whether that call
     // is throwing or not
-    constexpr auto choice = choose<decltype(value)>();
+    constexpr auto choice = choose<T>();
 
     if constexpr (choice.strategy == state::integer_call)
     {
