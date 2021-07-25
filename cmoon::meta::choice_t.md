@@ -32,15 +32,15 @@ Used in meta programming to instantiate different `choice_t` based on compile-ti
 
 import cmoon.meta;
 
+template<class T>
+void func(const T& value) noexcept(std::integer<T>);
+
 enum class state
 {
     floating_call,
     integer_call,
     none
 };
-
-template<class T>
-void func(const T& value) noexcept(std::integer<T>);
 
 template<class T>
 consteval cmoon::meta::choice_t<state> choose() noexcept
