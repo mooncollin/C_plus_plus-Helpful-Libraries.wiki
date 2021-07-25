@@ -93,7 +93,7 @@ using type_list<Types...>::complete_type<T, ExtraArgs...> = T<Types..., ExtraArg
 | [index](https://github.com/mooncollin/C_plus_plus-Helpful-Libraries/wiki/type_list%EF%BC%9CTypes...%EF%BC%9E::index) | Returns the index of a given type |
 | [contains](https://github.com/mooncollin/C_plus_plus-Helpful-Libraries/wiki/type_list%EF%BC%9CTypes...%EF%BC%9E::contains) | Checks if a given type is present |
 | [is_unique](https://github.com/mooncollin/C_plus_plus-Helpful-Libraries/wiki/type_list%EF%BC%9CTypes...%EF%BC%9E::is_unique) | Checks if all types are unique |
-| is_all_same_type | Checks if all types are the same |
+| [is_all_same_type](https://github.com/mooncollin/C_plus_plus-Helpful-Libraries/wiki/type_list%EF%BC%9CTypes...%EF%BC%9E::is_all_same_type) | Checks if all types are the same |
 | all_of | Checks if all types return true from the given predicate |
 | any_of | Checks if any types return true from the given predicate |
 | none_of | Checks if no types return true from the given predicate |
