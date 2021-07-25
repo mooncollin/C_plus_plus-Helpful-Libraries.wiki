@@ -50,7 +50,7 @@ using type_list<Types...>::concatenate<TypesLists...> = /* see below */;
 
 The concatenate alias denotes a `type_list` that contains all the types of this `type_list` and all types from each `TypesLists...` pack. These types are in the order in which they appear in the pack. Empty `type_list`s (`type_list<>`) do not add any types.
 
-Calling concatenate with types that are not specializations of `type_list` are ill-formed.
+Calling concatenate with types that are not specializations of `type_list` is ill-formed.
 
 **filter**
 ```c++
