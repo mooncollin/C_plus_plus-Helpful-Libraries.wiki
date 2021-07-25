@@ -40,9 +40,7 @@ enum class state
 };
 
 template<class T>
-void func(const T& value) noexcept(std::integer<T>)
-{
-}
+void func(const T& value) noexcept(std::integer<T>);
 
 template<class T>
 consteval cmoon::meta::choice_t<state> choose() noexcept
