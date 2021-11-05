@@ -14,7 +14,7 @@ Inside each folder will contain a module file with the same name. This module fi
 
 Many libraries within here may reference other libraries. Typically, they import the entire library as expected. Sometimes they may import just part of the library for circular dependency reasons. In this case, care is taken to ensure the partial import is correct.
 
-All tests are under the [tests](https://github.com/mooncollin/C_plus_plus-Helpful-Libraries/tree/master/tests) folder. Just like the structure of the source code, the test code will contain a folder for each library. Each folder contains a module file named the same thing as the library and is where all tests for that library get exported. A driver program is in each folder to run tests for that library. A driver program for the entire project is coming soon.
+All tests are under the [tests](https://github.com/mooncollin/C_plus_plus-Helpful-Libraries/tree/master/tests) folder. Just like the structure of the source code, the test code will contain a folder for each library. Each folder contains a module file named the same thing as the library and is where all tests for that library get exported. A driver program is in each folder to run tests for that library. A driver program for the entire project is included, and will run all available tests.
 
 ## Module Naming Convention
 Each library within this project will be its own module. Every module is prefixed with `cmoon`, as to distinguish it from other projects. The naming convention is similar to Java's packages/imports. For example, to import the [json](https://github.com/mooncollin/C_plus_plus-Helpful-Libraries/tree/master/src/cmoon/json) library, you would type: `import cmoon.json`.
